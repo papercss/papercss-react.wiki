@@ -1,6 +1,4 @@
-# React PaperCSS
-
-### List of React-ified components 
+### React-ified components 
 
 (some still need improvement)
 
